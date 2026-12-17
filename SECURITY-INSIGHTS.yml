@@ -69,16 +69,6 @@ security-testing:
       ad-hoc: true
       ci: true
       before-release: false
-  - tool-type: sast
-    tool-name: CodeQL
-    tool-version: latest
-    tool-url: https://codeql.github.com/
-    integration:
-      ad-hoc: false
-      ci: true
-      before-release: false
-    comment: |
-      We use the default configuration with the latest version.
 security-assessments:
   - auditor-name: Trail of Bits
     auditor-url: https://trailofbits.com
